@@ -7,7 +7,6 @@ Du an xay dung he thong dau gia do vat truc tuyen theo mo hinh C2C.
 - auction-admin-frontend: Giao dien quan tri vien
 - auction-client-frontend: Giao dien khach, nguoi mua va nguoi ban
 - auction-backend: Backend Spring Boot REST API
-- database: Chua file SQL Server tao co so du lieu
 - documents: Tai lieu phan tich, thiet ke, bao cao
 - screenshots: Anh giao dien va hinh minh hoa
 
