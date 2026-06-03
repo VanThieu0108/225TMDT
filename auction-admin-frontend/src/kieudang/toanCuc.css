@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --app-font-family: Roboto, sans-serif;
+  --bs-font-sans-serif: var(--app-font-family);
+  --bs-body-font-family: var(--app-font-family);
+  --admin-button-height: 38px;
+  --admin-button-padding-x: 14px;
+  --admin-button-min-width: 86px;
+  --admin-button-radius: 999px;
+  --admin-button-font-size: 13px;
+  --admin-button-transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+  --admin-control-height: 42px;
+  --admin-control-radius: 10px;
+  --admin-control-gap: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  font-family: var(--app-font-family);
+}
+
+body,
+button,
+input,
+textarea,
+select,
+optgroup,
+table,
+.btn,
+.form-control,
+.form-select,
+.card,
+.modal,
+.modal-content,
+.navbar,
+.dropdown-menu,
+.table {
+  font-family: var(--app-font-family);
+}
+
+button,
+a.dashboard-button,
+.quick-actions__grid a,
+.table-actions button,
+.user-modal-actions button,
+.pa-actions button,
+.pa-tabs button,
+.pa-dialog button,
+.pa-detail-card button,
+.dashboard-filter button,
+.dashboard-button,
+.quick-list__item button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--admin-button-min-width);
+  min-height: var(--admin-button-height);
+  padding-inline: var(--admin-button-padding-x);
+  border-radius: var(--admin-button-radius);
+  font-family: var(--app-font-family);
+  font-size: var(--admin-button-font-size);
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  transition: var(--admin-button-transition);
+}
+
+button::after,
+a.dashboard-button::after,
+.quick-actions__grid a::after,
+.table-actions button::after,
+.user-modal-actions button::after,
+.pa-actions button::after,
+.pa-tabs button::after,
+.pa-dialog button::after,
+.pa-detail-card button::after,
+.dashboard-filter button::after,
+.dashboard-button::after,
+.quick-list__item button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgba(255, 255, 255, 0.28);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.24s ease;
+}
+
+button:active,
+a.dashboard-button:active,
+.quick-actions__grid a:active,
+.table-actions button:active,
+.user-modal-actions button:active,
+.pa-actions button:active,
+.pa-tabs button:active,
+.pa-dialog button:active,
+.pa-detail-card button:active,
+.dashboard-filter button:active,
+.dashboard-button:active,
+.quick-list__item button:active {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+button:active::after,
+a.dashboard-button:active::after,
+.quick-actions__grid a:active::after,
+.table-actions button:active::after,
+.user-modal-actions button:active::after,
+.pa-actions button:active::after,
+.pa-tabs button:active::after,
+.pa-dialog button:active::after,
+.pa-detail-card button:active::after,
+.dashboard-filter button:active::after,
+.dashboard-button:active::after,
+.quick-list__item button:active::after {
+  opacity: 1;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:not(:disabled):hover,
+a.dashboard-button:hover,
+.quick-actions__grid a:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(15, 61, 117, 0.12);
+}
+
+input,
+select,
+textarea {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
